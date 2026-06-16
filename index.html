@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="archangelsk.css">
+</head>
+<body>
+    <img class="hero" src="./images/hero.png" alt="">
+    <section class="game">
+        <img src="./images/3.png" alt="">
+        <div class="game__text">
+            <div class="game__text-top">Играй и выигрывай!</div>
+            <div class="game__text-bottom">Играй в Cyberpunk 2077 и получи возможность выиграть консоль Xbox Series X или Sony PlayStation 5! Заполни форму ниже и приложи скриншот о покупке игры. Итоги розыгрыша будут подведены 1 февраля. Удачи! ;)</div>
+        </div>
+        <form class="feedback-form">
+            <div class="form-group">
+                <input type="text" placeholder="Имя" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <input placeholder="email" type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group file-upload">
+                <label for="screenshot">Прикрепить скриншот</label>
+                <input type="file" id="screenshot" name="screenshot" accept=".png, .jpg, .jpeg, .pdf">
+                <span class="file-hint">.png / .jpg / .pdf</span>
+            </div>
+            <button class="g-button" type="submit" class="submit-btn">Отправить</button>
+            <div class="checkbox-group">
+                <input type="checkbox" id="data-consent" name="data-consent" required>
+                <label for="data-consent">Согласен на обработку персональных данных</label>
+            </div>
+        </form>
+    </section>
+    <div class="hide">
+        <div class="hide__content">
+            <img class="img" src="./images/i.webp" alt="">
+            <p>Осталось 7 дней. Скоро Вам наберут</p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
